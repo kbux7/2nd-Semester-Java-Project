@@ -1,3 +1,5 @@
+# 2nd-Semester-Java-Project
+
 UNIVERSITY OF SINDH - GRAPHICAL DASHBOARD
 
 Included files
@@ -24,5 +26,3 @@ charts, management tabs, tables, search, fee tracking, and analytics.
 
 Note: The application retains the original sample records and stores changes
 in memory while the program is running. Changes are not saved after closing.
-
-# 2nd-Semester-Java-Project
