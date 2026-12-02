@@ -18,7 +18,7 @@ Requirements
 
 Run from a terminal in the folder containing the Java file:
 
-  javac -encoding UTF-8 UniMS.java
+  javac -encoding UTF-8 UniMS.java <br>
   java UniMS
 
 The program opens a desktop window with dashboard KPI cards, department
